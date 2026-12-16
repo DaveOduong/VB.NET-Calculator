@@ -1,6 +1,8 @@
 # VB.NET Calculator
 
 A desktop calculator developed using **Visual Basic .NET** and **Windows Forms**. It provides a graphical interface with mouse and keyboard input for performing basic mathematical operations.
+<img width="176" height="257" alt="image" src="https://github.com/user-attachments/assets/a1c29519-f41c-4794-ad48-22bc8cb77b16" />
+
 
 ## Features
 
